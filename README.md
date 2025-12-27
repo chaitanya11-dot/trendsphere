@@ -62,3 +62,16 @@ git clone https://github.com/chaitanya11-dot/trendsphere.git
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+
+🔮 Future Enhancements
+
+- Role-based authentication (Product Owner / Influencer / Agent)
+- Real backend with database integration
+- Real campaign analytics using APIs
+- AI-powered influencer matching system
+
+
+📌 Note
+
+This project was built with AI assistance and enhanced through learning, customization, and understanding of modern web development practices.
